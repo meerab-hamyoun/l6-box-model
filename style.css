@@ -1,0 +1,13 @@
+h1{  
+    border-top:5px solid violet;
+    border-bottom: 5px solid palevioletred;
+  border-left: 10px dotted green ;
+  border-right: 10px dashed blue;
+    padding-left: 150px ;
+    background-color: aqua;
+    margin: 10px;
+
+}
+img{float: right
+}
+
